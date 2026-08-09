@@ -125,7 +125,9 @@ common base-settings
                      , http-conduit >= 2.3
                      , http-types >= 0.12
                      , ini
-                     , memory >= 0.14
+                     -- crypton >=1.1 dropped memory in favour of ram, which exposes the
+                     -- same Data.ByteArray modules; needed for Digest's instances.
+                     , ram >= 0.20.1
                      , network-uri
                      , resourcet >= 1.2
                      , retry
